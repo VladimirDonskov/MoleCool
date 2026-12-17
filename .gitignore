@@ -1,0 +1,9 @@
+.godot/
+build/
+shots/
+*.idsig
+export_credentials.cfg
+*.keystore
+*.jks
+.env
+.env.*
